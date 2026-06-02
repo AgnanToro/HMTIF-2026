@@ -1,0 +1,200 @@
+/* Navbar CSS */
+
+.navbar-section {
+  background-color: #003399;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 0rem;
+  position: sticky; /* Ganti position menjadi sticky */
+  top: 0; /* Menempel di bagian atas halaman */
+  z-index: 1000; /* Pastikan navbar berada di atas konten lainnya */
+}
+
+/* Sticky navbar akan tetap berada di atas halaman ketika scroll */
+nav a {
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  display: flex;
+  /* margin-left: 2rem; */
+}
+
+nav img {
+  height: 64px;
+  width: auto;
+  text-align: center;
+  justify-content: center;
+  margin-top: 7px;
+  /* margin-left: 5.5rem; */
+}
+
+nav p {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+}
+
+/* Menu Hamburger */
+.menu {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  padding: 5px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.menu span {
+  background: white;
+  border-radius: 2px;
+  height: 3px;
+  margin: 3px 0;
+  width: 25px;
+  transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+/* Animasi Hamburger */
+.menu.open span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.menu.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu.open span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+/* Menu Items */
+nav ul {
+  list-style-type: none;
+  display: flex;
+  margin-left: 0;
+  /* margin-right: 5.5rem; */
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  color: white;
+  transition: background-color 0.3s ease-in-out;
+  border-radius: 4px;
+}
+
+nav ul li a:hover {
+  background-color: #1d4ed8;
+}
+
+/* Responsiveness */
+/* Responsiveness untuk Tablet dan Mobile */
+@media (max-width: 1024px) {
+  .menu {
+    display: flex;
+  }
+
+  nav ul {
+    display: flex; /* Ganti display menjadi flex untuk animasi */
+    flex-direction: column;
+    width: 100%; /* Full width dari kiri ke kanan */
+    background-color: #003399;
+    position: absolute;
+    top: 100%; /* Posisi tepat di bawah navbar */
+    left: 0;
+    transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0; /* Awalnya tidak terlihat */
+    border-radius: 0 0 15px 15px; /* Lengkungan di bawah kiri dan kanan */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Shadow di bawah */
+  }
+
+  nav ul.open {
+    max-height: 500px; /* Adjust based on menu height */
+    opacity: 1; /* Menjadi terlihat saat terbuka */
+  }
+
+  nav ul li {
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  nav ul li a {
+    display: block;
+    width: 100%;
+  }
+}
+
+/* Hover effect on dropdown */
+li.dropdown:hover .dropdown-menu {
+  display: block;
+  background-color: #003399;
+  padding: 8px;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+}
+
+.dropdown-menu li {
+  margin-left: 0;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 5px 10px;
+  color: white;
+}
+
+/* Hover effect on dropdown */
+li.dropdown:hover .dropdown-menu {
+  display: block;
+  background-color: #003399;
+  padding: 8px;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+}
+
+.dropdown-menu li {
+  margin-left: 0;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 5px 10px;
+  color: white;
+}
+/* 
+.dropdown-menu.open {
+  display: block;
+} */
