@@ -2,45 +2,38 @@ import { Footer } from "../../component/footer";
 
 // 1. Data produk langsung di dalam file
 const productData = [
-  {
-    id: 1,
-    image: "/assets/img/event/Pamflet sm.png",
-    name: "Seminar Nasional",
-    description:
-      "Forum berbagi wawasan dan inovasi AI serta ilustrasi digital bersama praktisi dan ahli.",
-    // link: "https://forms.gle/Jk2zXmnbacthm4U3A",
-  },
+  //{
+  // id: 1,
+  //image: "/assets/img/event/Pamflet sm.png",
+  //name: "Seminar Nasional",
+  //description:
+  //"Forum berbagi wawasan dan inovasi AI serta ilustrasi digital bersama praktisi dan ahli.",
+  // link: "https://forms.gle/Jk2zXmnbacthm4U3A",
+  //},
   {
     id: 2,
-    image: "/assets/img/event/pelatihan1.jpg",
+    image: "/assets/img/event/pelatihan1.webp",
     name: "Pelatihan Mahasiswa",
     description:
       "Pelatihan yang diadakan untuk meningkatkan skill mahasiswa Teknik Informatika.",
-    // link: "https://google.com",
+    link: "https://forms.gle/xnszj2JyzXq3trE49",
   },
-  {
-    id: 3,
-    image: "/assets/img/event/pelatihan2.jpg",
-    name: "Pelatihan Mahasiswa Batch 2",
-    description:
-      "Pelatihan yang diadakan untuk meningkatkan skill mahasiswa Teknik Informatika.",
-    // link: "https://google.com",
-  },
-  {
-    id: 4,
-    image: "/assets/img/event/web.jpg",
-    name: "Web Prog & UIUX Desain",
-    description: "Kompetisi pengembangan website dan desain antarmuka.",
-    // link: "https://forms.gle/oEoXzUy3KQ89C6CN8",
-  },
-  {
-    id: 5,
-    image: "/assets/img/event/pes.jpg",
-    name: "PES e-Football",
-    description:
-      "Kompetisi game sepak bola analog yang dimainkan oleh 2 orang.",
-    // link: "https://forms.gle/zHqGnA9AeUrqyuux6",
-  },
+
+  //{
+  //id: 4,
+  //image: "/assets/img/event/web.jpg",
+  //name: "Web Prog & UIUX Desain",
+  // description: "Kompetisi pengembangan website dan desain antarmuka.",
+  // link: "https://forms.gle/oEoXzUy3KQ89C6CN8",
+  //},
+  //{
+  //id: 5,
+  //image: "/assets/img/event/pes.jpg",
+  //name: "PES e-Football",
+  // description:
+  // "Kompetisi game sepak bola analog yang dimainkan oleh 2 orang.",
+  // link: "https://forms.gle/zHqGnA9AeUrqyuux6",
+  //},
 ];
 
 // 2. Komponen untuk tiap produk
