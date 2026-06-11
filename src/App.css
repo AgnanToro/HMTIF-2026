@@ -1376,6 +1376,11 @@ body {
   justify-items: center; /* Posisi item horizontal di tengah */
 }
 
+.jumkap.jumkap-single {
+  display: flex;
+  justify-content: center;
+}
+
 /* Style masing-masing produk.... */
 .pro-e {
   align-items: center;

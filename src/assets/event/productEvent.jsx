@@ -1,3 +1,4 @@
+import PropTypes from "prop-types";
 import { Footer } from "../../component/footer";
 
 // 1. Data produk langsung di dalam file
@@ -18,6 +19,7 @@ const productData = [
       "Pelatihan yang diadakan untuk meningkatkan skill mahasiswa Teknik Informatika.",
     link: "https://forms.gle/xnszj2JyzXq3trE49",
   },
+  
 
   //{
   //id: 4,
@@ -58,12 +60,21 @@ const ProductList = ({ name, img, description, link }) => {
   );
 };
 
+ProductList.propTypes = {
+  name: PropTypes.string.isRequired,
+  img: PropTypes.string,
+  description: PropTypes.string.isRequired,
+  link: PropTypes.string,
+};
+
 // 3. Komponen utama untuk render semua produk
 export const ProductEvent = () => {
+  const isSingle = productData.length === 1;
+
   return (
     <div className="jumpak">
       <h1>Event HM-TIF Unissula</h1>
-      <div className="jumkap">
+      <div className={`jumkap${isSingle ? " jumkap-single" : ""}`}>
         {productData.map((item) => (
           <ProductList
             key={item.id}
