@@ -2,8 +2,9 @@
 .footer-page {
   background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
   color: #ffffff;
-  margin-top: 48px;
+  margin-top: 0;
   padding: 0;
+  width: 100%;
   box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15);
   border-radius: 40px 40px 0 0;
 }

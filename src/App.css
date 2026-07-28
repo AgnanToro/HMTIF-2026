@@ -15,50 +15,63 @@ body {
 /* General styling for the homepage */
 .homepage {
   width: 100%;
-  height: 100vh;
+  min-height: 100vh;
   padding: 0;
   margin: 0;
+  display: flex;
+  flex-direction: column;
 }
 
-/* Header styling */
+.homepage > *:last-child {
+  margin-top: auto;
+}
+
+/* Header / hero — crop atas OK, orang di bawah tetap kelihatan */
 .header-box {
-  justify-content: center;
-  align-items: center;
   width: 100%;
-  height: 115vh; /* Adjust height as needed */
+  height: calc(100vh - 80px);
+  max-height: 900px;
   overflow: hidden;
   position: relative;
   padding: 0;
   margin: 0;
+  background: #0a0a0a;
 }
 
-/* Hero image styling */
+.header-box .carousel,
+.header-box .carousel-inner,
+.header-box .carousel-item {
+  height: 100%;
+}
+
+/* Cover full area, anchor ke bawah biar yang kepotong cuma atas */
 .header-box img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
-  border-radius: 4px;
+  object-position: center bottom;
+  border-radius: 0;
+  display: block;
 }
 
-/* Responsive design */
 @media (max-width: 768px) {
   .header-box {
-    height: 50vh;
+    height: 55vh;
+    max-height: none;
   }
 
   .header-box img {
-    border-radius: 0;
+    object-position: center bottom;
   }
 }
 
 /* Styling untuk Desc-Item */
 .Desc-Item {
-  margin-top: 3rem;
+  margin-top: 0;
   margin-bottom: 2rem;
   background-color: #ffffff;
   text-align: center;
-  padding-top: 100px;
+  padding-top: 48px;
   justify-content: center;
 }
 
@@ -1368,12 +1381,13 @@ body {
 .jumkap {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 380px));
-  gap: 10px;
+  gap: 20px;
   padding: 20px;
   margin: auto;
   background-color: #f9f9f9;
   justify-content: center;
-  justify-items: center; /* Posisi item horizontal di tengah */
+  justify-items: stretch;
+  align-items: stretch;
 }
 
 .jumkap.jumkap-single {
@@ -1383,66 +1397,88 @@ body {
 
 /* Style masing-masing produk.... */
 .pro-e {
-  align-items: center;
+  display: flex;
+  height: 100%;
+  width: 100%;
+  max-width: 380px;
 }
 
 .product-e {
   background-color: #e0e0e0;
   border: 1px solid #afaeb4;
   border-radius: 10px;
-  padding: 15px;
+  padding: 12px;
   /* box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px; */
   box-shadow:
     rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
     rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
     rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
   width: 100%;
-  max-width: 380px; /* Lebar tetap */
-  min-height: 480px; /* Tinggi seragam */
+  max-width: 380px;
+  height: 100%;
+  min-height: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  justify-content: center;
   margin-bottom: 20px;
+  box-sizing: border-box;
 }
 
 /* Isi dalam card */
 .product-event {
   flex: 1;
+  width: 100%;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  align-items: center;
 }
 
-/* Tombol selalu di bawah */
-.product-event a {
+/* Tombol / status selalu di bawah & sejajar */
+.product-event a,
+.product-event-closed {
   margin-top: auto;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-event-closed {
+  color: red;
+  font-weight: 600;
+  padding: 8px 16px;
 }
 
 /* Judul produk */
 .product-event h2 {
   font-size: 1.2rem;
-  margin-bottom: 10px;
+  margin: 0 0 10px;
+  min-height: 2.4em;
 }
 
 /* Deskripsi */
 .product-event p {
   font-size: 0.95rem;
-  margin-bottom: 10px;
+  margin: 0 0 15px;
   color: #444;
+  flex: 1;
 }
 
-/* Gambar */
+/* Gambar — full lebar kartu (tinggi cukup biar portrait fill width), poster utuh */
 .product-event img {
   width: 100%;
-  max-width: 300px;
+  max-width: 100%;
   height: auto;
-  margin-bottom: 15px;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  object-position: center;
+  margin: 0 0 15px;
   border-radius: 5px;
-  margin-left: 23px;
-  align-items: center;
-  justify-content: center;
+  display: block;
+  background: transparent;
 }
 
 /* Link tombol */

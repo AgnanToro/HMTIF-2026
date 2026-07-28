@@ -11,6 +11,17 @@ const productData = [
   //"Forum berbagi wawasan dan inovasi AI serta ilustrasi digital bersama praktisi dan ahli.",
   // link: "https://forms.gle/Jk2zXmnbacthm4U3A",
   //},
+
+  {
+    id: 1,
+    image: "/assets/img/event/infinitera1.webp",
+    name: "Web Development dan UI/UX Design ",
+    description:
+      "Kompetisi Web Development dan UI/UX Design yang menjadi wadah bagi peserta untuk menciptakan ide kreatif serta inovasi digital.",
+    link: "https://forms.gle/pGwpCyfLuxfpKEHKA",
+    status: "open",
+  },
+
   {
     id: 2,
     image: "/assets/img/event/pelatihan1.webp",
@@ -18,8 +29,9 @@ const productData = [
     description:
       "Pelatihan yang diadakan untuk meningkatkan skill mahasiswa Teknik Informatika.",
     link: "https://forms.gle/xnszj2JyzXq3trE49",
+    status: "closed",
   },
-  
+
 
   //{
   //id: 4,
@@ -39,20 +51,23 @@ const productData = [
 ];
 
 // 2. Komponen untuk tiap produk
-const ProductList = ({ name, img, description, link }) => {
+const ProductList = ({ name, img, description, link, status }) => {
   return (
     <div className="pro-e">
       <div className="product-e">
         <div className="product-event">
-          <img src={img || "/default-image.jpg"} alt={name} width="25%" />
+          <img src={img || "/default-image.jpg"} alt={name} />
           <h2>{name}</h2>
           <p>{description}</p>
-          {link ? (
+
+          {status === "open" ? (
             <a href={link} target="_blank" rel="noopener noreferrer">
               Daftar Sekarang
             </a>
           ) : (
-            <span style={{ color: "red" }}>Pendaftaran telah di tutup</span>
+            <span className="product-event-closed">
+              Pendaftaran telah ditutup
+            </span>
           )}
         </div>
       </div>
@@ -65,6 +80,7 @@ ProductList.propTypes = {
   img: PropTypes.string,
   description: PropTypes.string.isRequired,
   link: PropTypes.string,
+  status: PropTypes.string.isRequired,
 };
 
 // 3. Komponen utama untuk render semua produk
@@ -82,6 +98,7 @@ export const ProductEvent = () => {
             img={item.image}
             description={item.description}
             link={item.link}
+            status={item.status}
           />
         ))}
       </div>

@@ -72,9 +72,7 @@ export const Beranda = () => {
       <div>
         <Pendaftaran />
       </div>
-      <div>
-        <Footer />
-      </div>
+      <Footer />
     </div>
   );
 };
