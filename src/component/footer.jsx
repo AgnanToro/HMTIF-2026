@@ -42,7 +42,7 @@ export const Footer = () => {
             </div>
             <div className="contact-item">
               <FaPhone aria-hidden="true" />
-              <span>+62 831-7267-3146</span>
+              <span>+62 821-5035-4437</span>
             </div>
             <div className="contact-item">
               <FaMapMarkerAlt aria-hidden="true" />
@@ -61,7 +61,7 @@ export const Footer = () => {
         <div className="social-media" aria-label="Media sosial">
           <a
             className="social-btn whatsapp"
-            href="https://wa.me/6283172673146"
+            href="https://wa.me/6282150354437"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="WhatsApp HM TIF Unissula"

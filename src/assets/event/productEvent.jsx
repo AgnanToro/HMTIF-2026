@@ -11,6 +11,15 @@ const productData = [
   //"Forum berbagi wawasan dan inovasi AI serta ilustrasi digital bersama praktisi dan ahli.",
   // link: "https://forms.gle/Jk2zXmnbacthm4U3A",
   //},
+ {
+    id: 4,
+    image: "/assets/img/event/semnas.webp",
+    name: "Seminar Nasional",
+    description:
+      "Seminar nasional dengan tema AI dan peluang di era digital bersama para narasumber inspiratif.",
+    link: "https://docs.google.com/forms/d/e/1FAIpQLSfSR8Qoif_IDPM3sxNf87ttUHSiMG0crQjVerKD1HXQXqD9ug/viewform",
+    status: "open",
+  }, 
 
   {
     id: 1,
@@ -19,18 +28,31 @@ const productData = [
     description:
       "Kompetisi Web Development dan UI/UX Design yang menjadi wadah bagi peserta untuk menciptakan ide kreatif serta inovasi digital.",
     link: "https://forms.gle/pGwpCyfLuxfpKEHKA",
-    status: "open",
+    status: "closed",
   },
 
   {
-    id: 2,
+  id: 2,
+  image: "/assets/img/event/pes.webp",
+  name: "PES e-Football",
+     description:
+  "Kompetisi game sepak bola analog yang dimainkan oleh 2 orang.",
+  link: "https://forms.gle/2uVrwdvLdB2QuEAA8",
+  status: "closed",
+  },
+
+ 
+
+  {
+    id: 3,
     image: "/assets/img/event/pelatihan1.webp",
     name: "Pelatihan Mahasiswa",
     description:
       "Pelatihan yang diadakan untuk meningkatkan skill mahasiswa Teknik Informatika.",
     link: "https://forms.gle/xnszj2JyzXq3trE49",
     status: "closed",
-  },
+  }, 
+  ];
 
 
   //{
@@ -40,15 +62,8 @@ const productData = [
   // description: "Kompetisi pengembangan website dan desain antarmuka.",
   // link: "https://forms.gle/oEoXzUy3KQ89C6CN8",
   //},
-  //{
-  //id: 5,
-  //image: "/assets/img/event/pes.jpg",
-  //name: "PES e-Football",
-  // description:
-  // "Kompetisi game sepak bola analog yang dimainkan oleh 2 orang.",
-  // link: "https://forms.gle/zHqGnA9AeUrqyuux6",
-  //},
-];
+
+
 
 // 2. Komponen untuk tiap produk
 const ProductList = ({ name, img, description, link, status }) => {

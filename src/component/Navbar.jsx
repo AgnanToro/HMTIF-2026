@@ -66,12 +66,12 @@ export const Navbar = () => {
               </li>
               <li>
                 <NavLink to="/StructurePage" onClick={handleMenuClick}>
-                  Periode 2023/2024
+                  Periode 2024/2025
                 </NavLink>
               </li>
               <li>
                 <NavLink to="/StructurePage2" onClick={handleMenuClick}>
-                  Periode 2024/2025
+                  Periode 2026
                 </NavLink>
               </li>
             </ul>

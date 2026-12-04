@@ -22,7 +22,7 @@ export const StructurePage2 = () => {
 
         {/* Judul Halaman */}
         <div className="struckture-title">
-          <h2>Struktur Kepengurusan HM TIF 2024 - 2025</h2>
+          <h2>Struktur Kepengurusan HM TIF 2026</h2>
         </div>
 
         {/* Tampilkan data produk */}
