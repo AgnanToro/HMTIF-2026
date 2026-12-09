@@ -7,10 +7,16 @@ import { FaArrowUpRightFromSquare } from "react-icons/fa6";
 import { Link } from "react-router-dom";
 
 export const Structure = () => {
+  const featuredJobs = [
+    "Ketua Himpunan",
+    "Wakil Ketua Himpunan",
+    "Sekretaris I",
+    "Bendahara I",
+  ];
   const product = productData2
-    .slice(0, 4)
-    .map((item) => (
-      <Product key={item.id} name={item.name} img={item.image} job={item.job} />
+    .filter((item) => featuredJobs.includes(item.job))
+    .map((item, idx) => (
+      <Product key={item.id ?? idx} name={item.name} img={item.image} job={item.job} />
     ));
 
   return (

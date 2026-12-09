@@ -26,18 +26,25 @@ export const Tentang = () => {
           >
             Fakultas Teknologi Industri UNISSULA
           </h2>
-          <div className="col-12 col-md-4 d-flex justify-content-center mb-4 mb-md-0">
+          <div className="col-12 col-md-6 d-flex justify-content-center mb-4 mb-md-0">
             <img
               className="img-fluid"
-              style={{ width: "100%", height: "auto", maxHeight: "60vh", objectFit: "contain",  borderRadius: "10%", marginTop: "32px"}}
+              style={{
+                width: "100%",
+                height: "auto",
+                objectFit: "cover",
+                borderRadius: "16px",
+                boxShadow: "0 10px 25px rgba(0, 0, 0, 0.12)",
+                marginTop: "24px",
+              }}
               src={image}
-              alt="foto"
+              alt="Fakultas Teknologi Industri UNISSULA"
             />
           </div>
 
           {/* Teks */}
-          <div className="col-12 col-md-8 d-flex flex-column justify-content-center">
-            <p style={{ textAlign: "justify", fontSize: "1.1rem", lineHeight: "1.4", marginTop: "32px" }}>
+          <div className="col-12 col-md-6 d-flex flex-column justify-content-center">
+            <p style={{ textAlign: "justify", fontSize: "1.05rem", lineHeight: "1.6", marginTop: "24px" }}>
               Dalam rangka menunjang program pendidikan, Universitas Islam
               Sultan Agung sebagai Perguruan Tinggi Swasta yang juga merupakan
               bagian dari sistem pendidikan nasional, merasa terpanggil dan

@@ -24,10 +24,11 @@ export const productData2 = [
   // BPH
     { image: "/assets/img/Struktur/HM 2026/BPH/Mas Alfi 01.webp", name: "Alfi Hidayat", job: "Ketua Himpunan" },
   { image: "/assets/img/Struktur/HM 2026/BPH/Angga 01.webp", name: "Angga Surya Eka P.", job: "Wakil Ketua Himpunan" },
+   { image: "/assets/img/Struktur/HM 2026/BPH/Dwi 02.webp", name: "Dwi Rohatus Saniya S.", job: "Sekretaris I" },
+  { image: "/assets/img/Struktur/HM 2026/BPH/Tari 02.webp", name: "Sri Lestari", job: "Sekretaris II" },
   { image: "/assets/img/Struktur/HM 2026/BPH/Revinca 02.webp", name: "Revinca Cindy N.", job: "Bendahara I" },
     { image: "/assets/img/Struktur/HM 2026/BPH/Atih 02.webp", name: "Atih Hidayatun", job: "Bendahara II" },  
-  { image: "/assets/img/Struktur/HM 2026/BPH/Dwi 02.webp", name: "Dwi Rohatus Saniya S.", job: "Sekretaris I" },
-  { image: "/assets/img/Struktur/HM 2026/BPH/Tari 02.webp", name: "Sri Lestari", job: "Sekretaris II" },
+ 
 
   // DPE (PO)
     { image: "/assets/img/Struktur/HM 2026/DPE/Revalina 02.webp", name: "Revalina Hamida Az Zahra", job: "Ketua Divisi Dewan Pengawasan dan Evaluasi" },
