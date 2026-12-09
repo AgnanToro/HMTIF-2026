@@ -37,9 +37,9 @@ export const Kontak = () => {
                                 </a>
                             </td>
                             <td>
-                                <a className="whatsapp" href="https://wa.me/6283172673146" target="_blank">
-                                    Keisya Anazwa <br />
-                                    (Ketua HM-TIF 2024/2025)
+                                <a className="whatsapp" href="https://wa.me/6282150354437" target="_blank">
+                                    Alfi Hidayat <br />
+                                    (Ketua HM-TIF 2026)
                                 </a>
                             </td>
                             <td>

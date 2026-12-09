@@ -22,7 +22,7 @@ export const Program = () => {
 
         {/* Judul Halaman */}
         <div className="proker-title">
-          <h2>Program Kerja HM TIF 2024 - 2025</h2>
+          <h2>Program Kerja HM TIF 2026 </h2>
         </div>
 
         {/* Tampilkan data produk dalam bentuk grid */}

@@ -37,36 +37,39 @@ export const productData2 = [
 
   // PSDM
     { image: "/assets/img/Struktur/HM 2026/PSDM/Gigeh 01.webp", name: "Muhammad Gigeh Wicaksono", job: "Ketua Divisi Pengembangan Sumber Daya Mahasiswa" },
-  { image: "/assets/img/Struktur/HM 2026/PSDM/Aula Fatha 02.webp", name: "Aula Fatha", job: "Pengembangan Sumber Daya Mahasiswa" },
+  { image: "/assets/img/Struktur/HM 2026/PSDM/Aula Fatha 02.webp", name: "Muhammad Aula Fatha", job: "Pengembangan Sumber Daya Mahasiswa" },
   { image: "/assets/img/Struktur/HM 2026/PSDM/Dyas 01.webp", name: "Dyas Alif Maulana", job: "Pengembangan Sumber Daya Mahasiswa" },
-  { image: "/assets/img/Struktur/HM 2026/PSDM/Marco 02.webp", name: "Marco syahin Masyhur", job: "Pengembangan Sumber Daya Mahasiswa" },
+  { image: "/assets/img/Struktur/HM 2026/PSDM/Marco 02.webp", name: "Marco Syahin Masyhur", job: "Pengembangan Sumber Daya Mahasiswa" },
   { image: "/assets/img/Struktur/HM 2026/PSDM/Rafly 01.webp", name: "Rafly Oktavian Ramadhan", job: "Pengembangan Sumber Daya Mahasiswa" },
-  { image: "/assets/img/Struktur/HM 2026/PSDM/Robiatul 03.webp", name: "Robiatul", job: "Pengembangan Sumber Daya Mahasiswa" },
+  { image: "/assets/img/Struktur/HM 2026/PSDM/Robiatul 03.webp", name: "Robiatul Adawiyah", job: "Pengembangan Sumber Daya Mahasiswa" },
   { image: "/assets/img/Struktur/HM 2026/PSDM/Vina 02.webp", name: "Vina Oktavia Desy R.", job: "Pengembangan Sumber Daya Mahasiswa" },
 
   // RISTEK
     { image: "/assets/img/Struktur/HM 2026/RISTEK/Yoga 01 (1).webp", name: "Muhammad Yusuf Prayoga", job: "Ketua Divisi Riset dan Teknologi" },
       { image: "/assets/img/Struktur/HM 2026/RISTEK/Agnan2.webp", name: "Agnan Toro", job: "Riset dan Teknologi" },
   { image: "/assets/img/Struktur/HM 2026/RISTEK/Eka 02.webp", name: "Eka Sapta Ariani", job: "Riset dan Teknologi" },
-  { image: "/assets/img/Struktur/HM 2026/RISTEK/Farrel 01.webp", name: "Farrel", job: "Riset dan Teknologi" },
+  { image: "/assets/img/Struktur/HM 2026/RISTEK/Farrel 01.webp", name: "Farrel Adi Nugraha Prastya", job: "Riset dan Teknologi" },
   { image: "/assets/img/Struktur/HM 2026/RISTEK/Kholilur 01.webp", name: "Kholilur Rahman", job: "Riset dan Teknologi" },
-  { image: "/assets/img/Struktur/HM 2026/RISTEK/Lutfi 01.webp", name: "Lutfi", job: "Riset dan Teknologi" },
-  { image: "/assets/img/Struktur/HM 2026/RISTEK/Reva Salisa 01.webp", name: "Reva Salisa", job: "Riset dan Teknologi" },
+  { image: "/assets/img/Struktur/HM 2026/RISTEK/Lutfi 01.webp", name: "Lutfi Abdul Karim", job: "Riset dan Teknologi" },
+  { image: "/assets/img/Struktur/HM 2026/RISTEK/Reva Salisa 01.webp", name: "Reva Salisa Auliya", job: "Riset dan Teknologi" },
 
 
   // Kominfo
-    { image: "/assets/img/Struktur/HM 2026/MEDINFO/Naufal 01.webp", name: "M. Naufal Adji Utama", job: "Ketua Divisi Media dan Informasi" },
+  { image: "/assets/img/Struktur/HM 2026/MEDINFO/Naufal 01.webp", name: "M. Naufal Adji Utama", job: "Ketua Divisi Media dan Informasi" },
+  { image: "/assets/img/Struktur/HM 2026/MEDINFO/Bunga 03.webp", name: "Minkhatu Bunga Mahmudah", job: "Media dan Informasi" },
   { image: "/assets/img/Struktur/HM 2026/MEDINFO/Alfiyan 01.webp", name: "Alfiyan Arif Maulana A.", job: "Media dan Informasi" },
-  { image: "/assets/img/Struktur/HM 2026/MEDINFO/Guntur 01.webp", name: "Guntur", job: "Media dan Informasi" },
+  { image: "/assets/img/Struktur/HM 2026/MEDINFO/Guntur 01.webp", name: "Guntur Armadani", job: "Media dan Informasi" },
   { image: "/assets/img/Struktur/HM 2026/MEDINFO/Mas Fahrul 01.webp", name: "Fahrul Islami Arsya F.", job: "Media dan Informasi" },
   { image: "/assets/img/Struktur/HM 2026/MEDINFO/Miftahudin 03.webp", name: "Miftahudin", job: "Media dan Informasi" },
   { image: "/assets/img/Struktur/HM 2026/MEDINFO/Rohman 01.webp", name: "Rohman Hermawan", job: "Media dan Informasi" },
 
   // Sosmas
     { image: "/assets/img/Struktur/HM 2026/SOSMAS/Dimas 01.webp", name: "Dimas Alfiansyah", job: "Ketua divisi Sosial Masyarakat" },
-  { image: "/assets/img/Struktur/HM 2026/SOSMAS/Afi 01.webp", name: "Afi", job: "Sosial Masyarakat" },
+          { image: "/assets/img/Struktur/HM 2026/SOSMAS/David 02.webp", name: "David Kusuma Bayu A.", job: "Sosial Masyarakat" },
+      { image: "/assets/img/Struktur/HM 2026/SOSMAS/Afi 01.webp", name: "Afifatul Khusna", job: "Sosial Masyarakat" },
+  { image: "/assets/img/Struktur/HM 2026/SOSMAS/Afi 01.webp", name: "Afifatul Khusna", job: "Sosial Masyarakat" },
   { image: "/assets/img/Struktur/HM 2026/SOSMAS/Devi 02.webp", name: "Devi Himawan Puspita", job: "Sosial Masyarakat" },
-  { image: "/assets/img/Struktur/HM 2026/SOSMAS/Hanif 01.webp", name: "Hanif", job: "Sosial Masyarakat" },
+  { image: "/assets/img/Struktur/HM 2026/SOSMAS/Hanif 01.webp", name: "Azka Hanif Taufiq", job: "Sosial Masyarakat" },
   { image: "/assets/img/Struktur/HM 2026/SOSMAS/Indry 02.webp", name: "Syariska Indry Astuti", job: "Sosial Masyarakat" },
   { image: "/assets/img/Struktur/HM 2026/SOSMAS/Tegar 01.webp", name: "Tegar Wibisono", job: "Sosial Masyarakat" },
 
@@ -76,5 +79,6 @@ export const productData2 = [
    { image: "/assets/img/Struktur/HM 2026/EKRAF/Ezzy 01.webp", name: "Ezzy Kurbana", job: "Ekonomi Kreatif" },
   { image: "/assets/img/Struktur/HM 2026/EKRAF/Fitriyani 02.webp", name: "Fitriyani Muanisa", job: "Ekonomi Kreatif" },
   { image: "/assets/img/Struktur/HM 2026/EKRAF/Meilia 01.webp", name: "Meilia Tribuana Maharani", job: "Ekonomi Kreatif" },
-  { image: "/assets/img/Struktur/HM 2026/EKRAF/Wafi 03.webp", name: "Wafi", job: "Ekonomi Kreatif" },
+  { image: "/assets/img/Struktur/HM 2026/EKRAF/Wafi 03.webp", name: "Wafiyatul Wafiroh", job: "Ekonomi Kreatif" },
+  { image: "/assets/img/Struktur/HM 2026/EKRAF/Irfan Bagus 01.webp", name: "Irfan Bagus Satrio", job: "Ekonomi Kreatif" },
 ];

@@ -16,7 +16,7 @@ export const Structure = () => {
   return (
     <div className="struktur">
       <div className="struktur-kepengurusan container">
-        <h1>Struktur Kepengurusan 2024 - 2025</h1>
+        <h1>Struktur Kepengurusan HM-TIF Periode 2026</h1>
         <Carousel responsive={responsive}>{product}</Carousel>
         <div className="all-profile">
           <Link to="/StructurePage2">

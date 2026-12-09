@@ -26,11 +26,13 @@ body {
   margin-top: auto;
 }
 
-/* Header / hero — crop atas OK, orang di bawah tetap kelihatan */
+/* Header / hero — pas 1 halaman di desktop (potong atas secukupnya), penuh 3:2 di mobile */
 .header-box {
   width: 100%;
-  height: calc(100vh - 80px);
-  max-height: 900px;
+  height: calc(100vh - 96px);
+  height: calc(100dvh - 96px);
+  max-height: 66.6667vw; /* Jaga rasio maksimal 3:2 agar sisi kiri/kanan tidak terpotong */
+  min-height: 220px;
   overflow: hidden;
   position: relative;
   padding: 0;
@@ -44,24 +46,37 @@ body {
   height: 100%;
 }
 
-/* Cover full area, anchor ke bawah biar yang kepotong cuma atas */
 .header-box img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center bottom;
+  object-position: center 62%;
   border-radius: 0;
   display: block;
 }
 
-@media (max-width: 768px) {
+/* Atur titik fokus vertikal tiap slide agar kepala atas selalu punya ruang & tidak terpotong */
+.header-box .carousel-item:nth-child(1) img {
+  object-position: center 62%;
+}
+
+.header-box .carousel-item:nth-child(2) img {
+  object-position: center 42%;
+}
+
+.header-box .carousel-item:nth-child(3) img {
+  object-position: center 64%;
+}
+
+@media (max-width: 768px), (max-width: 1024px) and (orientation: portrait) {
   .header-box {
-    height: 55vh;
+    height: auto;
     max-height: none;
+    aspect-ratio: 3 / 2;
   }
 
-  .header-box img {
-    object-position: center bottom;
+  .header-box .carousel-item:nth-child(n) img {
+    object-position: center center;
   }
 }
 

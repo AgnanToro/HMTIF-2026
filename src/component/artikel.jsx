@@ -9,7 +9,7 @@ export const Artikel = () => {
 
     return (
         <div className="program-kerja container">
-            <h1>Artikel 2023 - 2024</h1>
+            <h1>Artikel 2026</h1>
 
             {/* Cek apakah ada produk yang sesuai, jika tidak ada tampilkan pesan */}
             {filteredProductData.length === 0 ? (
